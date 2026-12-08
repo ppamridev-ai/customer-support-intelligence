@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Model artifacts
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+
+# Generated files
+data/processed/
+Data Generation Code/
+logs/
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Temporary files
+*.tmp

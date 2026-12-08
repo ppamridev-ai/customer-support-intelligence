@@ -1,0 +1,31 @@
+ticket_id,ticket_text,ticket_category,priority,sentiment,secondary_category
+CH-001,"Every time I enter the code from my authenticator it asks for another one. I'm the only admin and tonight's launch is in an hour.",Account & Access,High,Neutral,
+CH-002,"cant get into my acct on the ipad but laptop works fine",Account & Access,Low,Neutral,
+CH-003,"Thanks for restoring my account yesterday. Could you help me change the email associated with it too?",Account & Access,Low,Positive,
+CH-004,"Lovely. Apparently one annual plan now means two withdrawals from my bank account.",Billing & Payments,Medium,Negative,
+CH-005,"Our accountant closes the books Friday and needs a tax receipt for last month's subscription.",Billing & Payments,Medium,Neutral,
+CH-006,"Everyone attempting to buy our membership is getting charged but the orders fail. We have stopped sending customers to checkout.",Billing & Payments,Critical,Neutral,Membership & Permissions
+CH-007,"The money went through but my course group still has a padlock. Class starts in ten minutes.",Membership & Permissions,High,Neutral,Billing & Payments
+CH-008,"why is someone who left last month still reading our private member discussions??",Membership & Permissions,High,Negative,Moderation & Safety
+CH-009,"Can we let our volunteer see the member list without giving them access to billing? No rush.",Membership & Permissions,Low,Neutral,
+CH-010,"Our new community looks great! Is there a way to put our own web address on it before next month's launch?",Community Setup,Low,Positive,
+CH-011,"The public site is showing a placeholder instead of our community. We just sent the launch email to 800 people.",Community Setup,High,Neutral,
+CH-012,"spent all morning arranging the homepage and its back to the default again",Community Setup,Medium,Negative,
+CH-013,"I wrote a long announcement on the train and now the editor has nothing in it. Seriously?",Content & Discussions,Medium,Negative,
+CH-014,"The PDF attaches on desktop but not on my phone. I'll use desktop for now.",Content & Discussions,Low,Neutral,
+CH-015,"The thread exists if I use the direct URL but members can't find it from the search bar.",Content & Discussions,Medium,Neutral,
+CH-016,"We're opening the webinar now and none of the registered attendees can join. There is no alternate meeting link.",Events & Engagement,High,Neutral,
+CH-017,"The calendar says 9 for me and 10 for my colleague in the same city. Which one is correct?",Events & Engagement,Medium,Neutral,
+CH-018,"Loved the new polls! Could you check why my vote didn't count in our practice survey?",Events & Engagement,Low,Positive,
+CH-019,"My inbox has become a shrine to the same weekly digest. Six copies so far.",Notifications,Medium,Negative,
+CH-020,"I muted the group but still get pinged every time someone replies. pls check",Notifications,Medium,Negative,
+CH-021,"The little red number won't go away even though I've read everything. Not a big deal.",Notifications,Low,Neutral,
+CH-022,"A member is posting private addresses in public threads and our moderators cannot take them down. It's still happening.",Moderation & Safety,Critical,Neutral,Content & Discussions
+CH-023,"I blocked this person twice and they are still sending me threatening messages.",Moderation & Safety,High,Negative,
+CH-024,"Could you explain how to appeal a suspension? I can wait until next week.",Moderation & Safety,Low,Neutral,
+CH-025,"Our board meeting is tomorrow and the active member report says zero even though the roster has hundreds.",Analytics & Reporting,High,Neutral,
+CH-026,"csv comes out with headers only. i can copy the figures manually this week",Analytics & Reporting,Medium,Neutral,
+CH-027,"Thanks for the new dashboard. The date selector seems to ignore the end date on my test workspace.",Analytics & Reporting,Low,Positive,
+CH-028,"Our CRM has stopped receiving new signups since lunch. We have a queue of customers to onboard today.",Integrations & API,High,Neutral,
+CH-029,"Wonderful, now I get to delete every duplicate contact your connector creates.",Integrations & API,Medium,Negative,
+CH-030,"The API gives a 401 with a fresh key in our staging environment. Production is unaffected.",Integrations & API,Low,Neutral,

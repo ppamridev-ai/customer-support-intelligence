@@ -1,0 +1,35 @@
+# Deep Learning
+torch
+transformers
+datasets
+accelerate
+safetensors
+
+# Machine Learning
+scikit-learn
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Model Evaluation
+evaluate
+
+# Experiment Tracking
+mlflow
+
+# Notebook Environment
+jupyterlab
+ipykernel
+
+# Utilities
+python-dotenv
+pyyaml
+tqdm
+joblib
+
+# Testing
+pytest
