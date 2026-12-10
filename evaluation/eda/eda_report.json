@@ -1,0 +1,16 @@
+{
+    "total_tickets": 10000,
+    "training_tickets": 7000,
+    "validation_tickets": 1500,
+    "test_tickets": 1500,
+    "ticket_categories": 10,
+    "priority_classes": 4,
+    "sentiment_classes": 3,
+    "average_word_count": 24.58,
+    "duplicate_ticket_ids": 0,
+    "empty_tickets": 0,
+    "train_val_text_overlap": 0,
+    "train_test_text_overlap": 0,
+    "val_test_text_overlap": 0,
+    "near_duplicate_validation_tickets": 0
+}
