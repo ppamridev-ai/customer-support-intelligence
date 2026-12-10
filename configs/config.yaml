@@ -1,0 +1,40 @@
+project:
+  name: community-support-intelligence
+  version: "1.0.0"
+  random_seed: 42
+
+data:
+  raw_path: data/raw/support_tickets_10k_v2.csv
+  challenge_path: data/challenge/tickets_challenge_v2.csv
+  processed_dir: data/processed
+
+  text_column: ticket_text
+
+  target_columns:
+    - ticket_category
+    - priority
+    - sentiment
+
+model:
+  pretrained_model: distilbert-base-uncased
+  max_length: 128
+  device: auto
+
+training:
+  epochs: 3
+  batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  fp16: false
+
+evaluation:
+  primary_metric: macro_f1
+  output_dir: evaluation/eda
+
+artifacts:
+  model_dir: models
+  log_dir: logs
+
+mlflow:
+  experiment_name: community-support-classification
