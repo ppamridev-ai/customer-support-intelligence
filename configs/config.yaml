@@ -7,6 +7,9 @@ data:
   raw_path: data/raw/support_tickets_10k_v2.csv
   challenge_path: data/challenge/tickets_challenge_v2.csv
   processed_dir: data/processed
+  train_path: data/processed/train.csv
+  test_path: data/processed/test.csv
+  val_path: data/processed/val.csv
 
   text_column: ticket_text
 
